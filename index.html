@@ -1,0 +1,1191 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio BTS SIO – Ilyès Haouara</title>
+<meta name="claude:search" content="Portfolio professionnel d'un étudiant en BTS SIO option SISR pour l'épreuve E5 : CV, tableau de couverture des six compétences du Bloc 1, fiches de réalisation dépliables, veille technologique, stages, projets et documentation. Site multipage aux bandeaux de couleurs franches, une couleur par rubrique et par compétence, avec un schéma du réseau de la maquette en page d'accueil. Genre : portfolio étudiant, portefeuille de compétences, CV en ligne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#131315);--ink:light-dark(#141414,#f2f1ec);--mute:light-dark(#5c5c5c,#a9a8a2);--rule:light-dark(#dcdcdc,#2e2e31);--soft:light-dark(#f3f3f1,#1d1d20);
+  --rouge:#ff4a1c;--bleu:#2340e8;--jaune:#ffd02e;--rose:#ff8fc8;--cyan:#2cc4e6;--violet:#7b4dff;--orange:#ff8a1f;--noir:#141414;
+  --warn:light-dark(#9a4a00,#ffb066);--warnbg:light-dark(#fff1d6,#2c2113);
+  --titre:"Sofia Sans Condensed","Arial Narrow",Arial,sans-serif;--texte:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --page:var(--rouge)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--texte);overflow-x:clip}
+h1,h2,h3{font-family:var(--titre);font-weight:800;line-height:1.05;margin:0}
+a{color:inherit;text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+code{font-family:var(--mono);font-size:.86em;background:var(--soft);border-radius:3px;padding:.05em .3em;overflow-wrap:anywhere}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:.5rem;z-index:40;background:var(--bg);padding:.5rem .8rem}
+.in{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<style>
+.barre{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:4px solid var(--page)}
+.barre .in{display:flex;align-items:center;gap:1.2rem;min-height:60px}
+.marque{font-family:var(--titre);font-weight:800;font-size:1.45rem;text-decoration:none;white-space:nowrap}
+.barre nav{flex:1;overflow-x:auto;scrollbar-width:none}.barre nav::-webkit-scrollbar{display:none}
+.barre ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}.barre li{flex:none}
+.barre nav a{display:block;padding:.55rem .7rem;text-decoration:none;font-weight:500;white-space:nowrap;border-radius:4px}
+.barre nav a:hover{background:var(--soft)}
+.barre nav a[aria-current=page]{background:var(--page);color:var(--sur,#fff)}
+.mode{font:600 .95rem var(--texte);min-height:44px;padding:0 1rem;border:2px solid var(--ink);border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer;white-space:nowrap}
+.mode[aria-pressed=true]{background:transparent;color:var(--ink)}
+.apercu{margin:0;background:var(--ink);color:var(--bg);text-align:center;padding:.45rem 1rem;font-weight:500}
+@media(max-width:620px){.marque{display:none}}
+</style>
+<header class="barre">
+  <div class="in">
+    <a class="marque" href="#accueil" id="marque">Ilyès Haouara</a>
+    <nav aria-label="Rubriques du portfolio"><ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#veille">Veille</a></li>
+      <li><a href="#stages">Stages</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#documentation">Documentation</a></li>
+      <li><a href="#projet-pro">Projet pro</a></li>
+    </ul></nav>
+    <button type="button" class="mode" id="mode" aria-pressed="false" hidden>Aperçu jury</button>
+  </div>
+  <p class="apercu" id="apercu" hidden>Aperçu jury : seul le travail achevé et rempli est affiché.</p>
+</header>
+
+<style>
+main{min-height:70vh}
+main>section.cachee{display:none}
+.tete{background:var(--c);color:var(--t)}
+.tete .in{padding-block:clamp(36px,6vw,72px) clamp(28px,4vw,48px)}
+.tete h2{font-size:clamp(2.6rem,7vw,4.6rem)}
+.tete p{max-width:44rem;margin:.9rem 0 0;font-size:1.1rem}
+.corps{padding-block:clamp(28px,4vw,56px)}
+h3{font-size:1.75rem;margin:2.2rem 0 .7rem}
+p{margin:0 0 1rem}
+.prose{max-width:42rem}
+.vide{color:var(--warn);font-style:italic}
+.note{max-width:46rem;background:var(--warnbg);color:var(--warn);border-radius:4px;padding:.55rem .85rem;margin:.7rem 0 0;font-size:.95rem}
+.libelle{color:var(--mute);font-weight:500}
+</style>
+
+<main id="contenu">
+
+<style>
+.accueil{background:var(--rouge);color:#fff}
+.accueil .in{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;padding-block:clamp(40px,6vw,80px)}
+@media(min-width:900px){.accueil .in{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}}
+.accueil h1{font-size:clamp(3.6rem,10vw,7.2rem);line-height:.92}
+.lede{font-size:clamp(1.15rem,2.2vw,1.4rem);max-width:30rem;margin:1.4rem 0 1.6rem}
+.liens{display:flex;flex-wrap:wrap;gap:.6rem}
+.liens a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:4px;background:#fff;color:#141414;font-weight:600;text-decoration:none}
+.liens a.sec{background:transparent;color:#fff;border:2px solid #fff}
+.maj{margin:1.4rem 0 0;opacity:.9}
+.reseau{width:100%;height:auto;display:block}
+.reseau text{font-family:var(--texte)}
+.legende-reseau{margin:.6rem 0 0;font-size:.95rem;opacity:.92}
+</style>
+<section class="accueil" id="accueil" data-c="rouge">
+  <div class="in">
+    <div>
+      <h1 id="nom">Ilyès Haouara</h1>
+      <p class="lede" id="accroche"></p>
+      <p class="liens"><a href="#realisations">Voir les réalisations</a><a class="sec" href="#cv">Lire le CV</a></p>
+      <p class="maj" id="maj"></p>
+    </div>
+    <figure style="margin:0">
+      <svg class="reseau" viewBox="0 0 640 450" role="img" aria-labelledby="t-reseau">
+        <title id="t-reseau">Schéma de la maquette Studio Mistral sous Ubuntu : trois serveurs et deux postes sur le réseau 192.168.10.0/24, dans VirtualBox sur le PC n° 13 du lycée</title>
+        <rect x="6" y="6" width="628" height="438" rx="14" fill="#e23c12"/>
+        <rect x="6" y="6" width="628" height="438" rx="14" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="7 7"/>
+        <text x="26" y="40" fill="#fff" font-size="17" font-weight="600">PC n° 13 du lycée, VirtualBox 7.2</text>
+        <!-- câbles -->
+        <g stroke="#141414" stroke-width="4">
+          <line x1="110" y1="176" x2="110" y2="226"/><line x1="320" y1="176" x2="320" y2="226"/><line x1="530" y1="176" x2="530" y2="226"/>
+          <line x1="190" y1="250" x2="190" y2="292"/><line x1="450" y1="250" x2="450" y2="292"/>
+        </g>
+        <!-- serveurs -->
+        <g id="srv">
+          <polygon points="40,78 54,64 194,64 180,78" fill="#ffd8cc"/>
+          <polygon points="180,78 194,64 194,162 180,176" fill="#8f2004"/>
+          <rect x="40" y="78" width="140" height="98" fill="#fff"/>
+          <rect x="52" y="148" width="116" height="6" fill="#141414" opacity=".15"/>
+          <rect x="52" y="160" width="116" height="6" fill="#141414" opacity=".15"/>
+          <circle cx="160" cy="92" r="5" fill="#1fb36b"/>
+        </g>
+        <use href="#srv" x="210"/><use href="#srv" x="420"/>
+        <g fill="#141414">
+          <text x="52" y="104" font-size="19" font-weight="700">srv-infra01</text>
+          <text x="52" y="124" font-size="15">192.168.10.11</text>
+          <text x="52" y="142" font-size="15">DNS et DHCP</text>
+          <text x="262" y="104" font-size="19" font-weight="700">srv-web01</text>
+          <text x="262" y="124" font-size="15">192.168.10.20</text>
+          <text x="262" y="142" font-size="15">Apache</text>
+          <text x="472" y="104" font-size="19" font-weight="700">srv-parc01</text>
+          <text x="472" y="124" font-size="15">192.168.10.30</text>
+          <text x="472" y="142" font-size="15">GLPI et OCS</text>
+        </g>
+        <!-- commutateur -->
+        <rect x="40" y="222" width="560" height="32" rx="4" fill="#141414"/>
+        <text x="320" y="243" fill="#fff" font-size="16" font-weight="600" text-anchor="middle">LAN-MISTRAL, 192.168.10.0/24</text>
+        <!-- postes -->
+        <g id="pc">
+          <rect x="120" y="292" width="140" height="88" rx="6" fill="#141414"/>
+          <rect x="128" y="300" width="124" height="66" rx="2" fill="#2340e8"/>
+          <polygon points="128,300 200,300 128,350" fill="#fff" opacity=".14"/>
+          <rect x="178" y="380" width="24" height="14" fill="#141414"/>
+          <rect x="158" y="394" width="64" height="7" rx="3" fill="#141414"/>
+        </g>
+        <use href="#pc" x="260"/>
+        <g fill="#fff">
+          <text x="136" y="326" font-size="17" font-weight="700">pc-crea01</text>
+          <text x="136" y="346" font-size="14">Ubuntu, DHCP</text>
+          <text x="396" y="326" font-size="17" font-weight="700">pc-crea03</text>
+          <text x="396" y="346" font-size="14">Windows 11</text>
+        </g>
+        <text x="26" y="428" fill="#fff" font-size="15">SSH du PC vers les serveurs : ports 2211, 2212 et 2213</text>
+      </svg>
+      <figcaption class="legende-reseau">La maquette du Studio Mistral sous Ubuntu 22.04, terminée le 10 décembre 2026 : les cinq machines sont inventoriées dans OCS.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.afaire{background:var(--warnbg);color:var(--warn)}
+.afaire .in{padding-block:2rem}
+.afaire h2{font-size:2.2rem}
+.afaire ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.5rem}
+.afaire li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem}
+.afaire li a,.afaire li>span:first-child{font-family:var(--titre);font-weight:800;font-size:1.1rem}
+@media(max-width:560px){.afaire li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="afaire" id="a-faire" hidden aria-labelledby="titre-afaire">
+  <div class="in">
+    <h2 id="titre-afaire">Reste à faire</h2>
+    <p id="compte-afaire" style="margin:.5rem 0 0"></p>
+    <ul id="liste-afaire"></ul>
+  </div>
+</section>
+
+<section id="profil">
+  <div class="in corps">
+    <div id="bloc-profil"></div>
+  </div>
+</section>
+
+<style>
+.cv{background:var(--noir);color:#fff}
+.cv .in{padding-block:clamp(36px,6vw,72px)}
+.cv h2{font-size:clamp(3rem,9vw,5.6rem);line-height:.95}
+.cv .poste{font-size:clamp(1.15rem,2.4vw,1.45rem);margin:.8rem 0 0;max-width:40rem}
+.contact{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin:1.2rem 0 0;padding:0;list-style:none}
+.feuille{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem}
+@media(min-width:880px){.feuille{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+.feuille h3{margin-top:0;padding-bottom:.4rem;border-bottom:4px solid var(--k)}
+.feuille section+section{margin-top:2.4rem}
+.ligne{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.3rem 1.2rem;padding:.9rem 0;border-top:1px solid var(--rule)}
+.ligne:first-of-type{border-top:0}
+.ligne .quand{font-family:var(--titre);font-weight:800;font-size:1.15rem}
+.ligne strong{display:block;font-size:1.08rem}
+.ligne .ou{color:var(--mute)}
+.ligne p{margin:.3rem 0 0}
+@media(max-width:520px){.ligne{grid-template-columns:minmax(0,1fr)}}
+.groupe{margin:0 0 1.1rem}
+.groupe strong{display:block}
+.puces{display:flex;flex-wrap:wrap;gap:.35rem;margin:.35rem 0 0;padding:0;list-style:none}
+.puces li{background:var(--soft);border-radius:3px;padding:.15rem .5rem;font-size:.95rem}
+.simple{margin:0;padding-left:1.1rem}
+.simple li{margin:.25rem 0}
+</style>
+<section id="cv">
+  <div class="cv"><div class="in">
+    <h2 id="cv-nom">Ilyès Haouara</h2>
+    <p class="poste" id="cv-poste"></p>
+    <ul class="contact" id="cv-contact"></ul>
+  </div></div>
+  <div class="in corps">
+    <div class="feuille">
+      <div>
+        <section style="--k:var(--bleu)"><h3>Formation</h3><div id="cv-formation"></div></section>
+        <section style="--k:var(--rouge)"><h3>Expérience</h3><div id="cv-experience"></div></section>
+        <section style="--k:var(--violet)"><h3>Ce que j'ai monté cette année</h3><div id="cv-realise"></div></section>
+      </div>
+      <div>
+        <section style="--k:var(--jaune)"><h3>Compétences techniques</h3><div id="cv-competences"></div></section>
+        <section style="--k:var(--cyan)"><h3>Langues</h3><div id="cv-langues"></div></section>
+        <section style="--k:var(--rose)"><h3>Certifications</h3><div id="cv-certifs"></div></section>
+        <section style="--k:var(--orange)"><h3>Centres d'intérêt</h3><div id="cv-interets"></div></section>
+      </div>
+    </div>
+    <div id="cv-notes"></div>
+  </div>
+</section>
+
+<style>
+.scroll{overflow-x:auto}
+.matrice{border-collapse:collapse;width:100%;min-width:40rem}
+.matrice th,.matrice td{padding:.8rem .6rem;border-bottom:1px solid var(--rule);text-align:center;vertical-align:middle}
+.matrice thead th{font-family:var(--titre);font-weight:800;font-size:1.5rem;color:#141414}
+.matrice thead th:first-child{background:var(--bg)!important;color:var(--mute);font:500 .95rem var(--texte);text-align:left}
+.matrice tbody th,.matrice tfoot th{text-align:left;position:sticky;left:0;z-index:1;background:var(--bg);min-width:14rem;max-width:22rem;font-weight:500}
+@media(max-width:560px){.matrice tbody th,.matrice tfoot th{min-width:10.5rem}}
+.matrice tbody th a{text-decoration:none;display:flex;gap:.6rem;align-items:baseline}
+.matrice tbody th a:hover .mt{text-decoration:underline}
+.matrice tfoot th,.matrice tfoot td{border-bottom:0;font-weight:600}
+.matrice tfoot tr+tr th,.matrice tfoot tr+tr td{font-weight:400;color:var(--mute)}
+.matrice .aucune{text-align:left;color:var(--mute)}
+.case{display:inline-block;width:1.4rem;height:1.4rem;border-radius:3px;border:3px solid var(--k);vertical-align:middle}
+.case.fait{background:var(--k)}
+.case.en-cours{background:linear-gradient(90deg,var(--k) 50%,transparent 50%)}
+.manque{color:var(--warn)}
+.synthese{font-size:1.2rem;font-weight:600;margin:1.4rem 0 .4rem}
+.legende{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:var(--mute);margin:0}
+.legende span{display:inline-flex;align-items:center;gap:.45rem}
+.legende .case{--k:var(--ink);width:1.1rem;height:1.1rem}
+.ref-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem;margin-top:2.2rem}
+.ref{border-top:6px solid var(--k);padding-top:.7rem}
+.ref h4{margin:0;font:800 1.3rem/1.15 var(--titre)}
+.ref ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--mute);font-size:.95rem}
+</style>
+<section id="competences" data-c="bleu">
+  <div class="tete"><div class="in"><h2>Compétences du Bloc 1</h2><p>Chaque ligne est une réalisation, chaque colonne une compétence. Un clic sur une réalisation ouvre sa fiche.</p></div></div>
+  <div class="in corps">
+    <div class="scroll"><table class="matrice" id="matrice"></table></div>
+    <p class="synthese" id="synthese"></p>
+    <p class="legende" id="legende"></p>
+    <div class="ref-grille" id="referentiel"></div>
+  </div>
+</section>
+
+<style>
+.filtres{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.8rem}
+.filtres button{font:800 1.1rem var(--titre);min-height:44px;padding:0 1rem;border:2px solid var(--k,var(--ink));border-radius:4px;background:transparent;color:var(--ink);cursor:pointer}
+.filtres button[aria-pressed=true]{background:var(--k,var(--ink));color:var(--kt,var(--bg))}
+.fiche{border-top:1px solid var(--rule)}
+.fiche:last-child{border-bottom:1px solid var(--rule)}
+.fiche>summary{list-style:none;cursor:pointer}
+.fiche>summary::-webkit-details-marker{display:none}
+.resume{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.35rem 1rem;align-items:baseline;padding:1.3rem 0}
+.id{font-family:var(--titre);font-weight:800;font-size:1.35rem;flex:none}
+.rt{font-weight:600;font-size:1.15rem}
+.fiche:hover .rt{text-decoration:underline;text-decoration-thickness:2px}
+.chev{width:.65rem;height:.65rem;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg);align-self:center}
+.fiche[open] .chev{transform:rotate(225deg)}
+.rmeta{grid-column:2/4;display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;color:var(--mute);font-size:.95rem}
+.comp{display:inline-block;font:800 .95rem/1.5 var(--titre);background:var(--k);color:var(--kt);border-radius:3px;padding:0 .45rem}
+.etat{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font-weight:500}
+.etat .case{--k:var(--ink);width:.95rem;height:.95rem;border-width:2px}
+.fcorps{padding:.2rem 0 2.4rem}
+.champs{display:grid;grid-template-columns:minmax(9rem,14rem) minmax(0,1fr);gap:1rem 2rem;margin:0}
+.champs dt{color:var(--mute);font-weight:600}
+.champs dd{margin:0;max-width:46rem}
+.champs ul,.preuves{margin:0;padding-left:1.2rem}
+@media(max-width:640px){.champs{grid-template-columns:minmax(0,1fr);gap:.15rem}.champs dd{margin-bottom:.9rem}.rmeta{grid-column:1/4}}
+</style>
+<section id="realisations" data-c="jaune">
+  <div class="tete"><div class="in"><h2>Réalisations</h2><p>Les fiches suivent le modèle du dossier : contexte, besoin, travail réalisé, pannes, tests et bilan.</p></div></div>
+  <div class="in corps">
+    <div class="filtres" id="filtres" role="group" aria-label="Filtrer par compétence"></div>
+    <div id="liste-realisations"></div>
+  </div>
+</section>
+
+<style>
+.element{border-top:1px solid var(--rule);padding:1.8rem 0}
+.element:last-child{border-bottom:1px solid var(--rule)}
+.element h3{margin:0 0 .5rem;font-size:1.6rem}
+.emeta{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;color:var(--mute);margin-bottom:.8rem;font-size:.95rem}
+.hors{color:var(--ink);font-weight:600}
+.sources{margin:.3rem 0 1rem;padding-left:1.2rem}
+</style>
+<section id="veille" data-c="rose">
+  <div class="tete"><div class="in"><h2>Veille technologique</h2><p>Comment je me tiens au courant, et ce que j'en retiens.</p></div></div>
+  <div class="in corps"><div id="liste-veille"></div></div>
+</section>
+
+<section id="stages" data-c="cyan">
+  <div class="tete"><div class="in"><h2>Stages</h2><p>Les périodes en entreprise de la formation.</p></div></div>
+  <div class="in corps"><div id="liste-stages"></div></div>
+</section>
+
+<section id="projets" data-c="violet">
+  <div class="tete"><div class="in"><h2>Projets en établissement</h2><p>Ateliers, TP et TD faits au lycée, avec le bloc auquel ils se rattachent.</p></div></div>
+  <div class="in corps"><div id="liste-projets"></div></div>
+</section>
+
+<section id="documentation" data-c="orange">
+  <div class="tete"><div class="in"><h2>Documentation</h2><p>Les procédures et les comptes rendus que j'ai rédigés.</p></div></div>
+  <div class="in corps"><div id="liste-documents"></div></div>
+</section>
+
+<section id="projet-pro" data-c="bleu">
+  <div class="tete"><div class="in"><h2>Projet professionnel</h2><p>Où je veux aller après le BTS.</p></div></div>
+  <div class="in corps"><div id="bloc-projet-pro"></div></div>
+</section>
+</main>
+
+<style>
+.pied{background:var(--page);color:var(--sur,#fff)}
+.pied .in{padding-block:2.2rem 3rem}
+.pied p{margin:0;max-width:52rem}
+@media print{.barre,.skip,.filtres,.mode,.apercu,.afaire,.note,.chev{display:none!important}body{background:#fff;color:#000;font-size:11pt}.scroll{overflow:visible}.matrice{min-width:0}.matrice tbody th,.matrice tfoot th{position:static}.fiche,.element{break-inside:avoid}a{text-decoration:none}}
+</style>
+<footer class="pied"><div class="in"><p id="pied"></p></div></footer>
+
+<script>
+{
+"use strict";
+
+/* =====================================================================
+   CONTENU DU PORTFOLIO
+   Tout le texte du site est dans ce bloc. Le tableau de couverture,
+   les filtres et la liste « Reste à faire » se recalculent tout seuls.
+   Dans un texte, entoure une commande de `backquotes` pour l'afficher
+   comme du code.
+   Statuts possibles : "fait", "en-cours", "prevu".
+   Un identifiant (R01, VT-001…) ne se renumérote jamais.
+   ===================================================================== */
+
+// true pendant l'année : champs vides, notes internes et « Reste à faire » visibles.
+// false avant l'épreuve : le site ne montre que le travail achevé et rempli.
+const BROUILLON = false;
+
+const MISE_A_JOUR = "14 décembre 2026";
+
+const PROFIL = {
+  nom: "Ilyès Haouara",
+  accroche: "Étudiant en 2ᵉ année de BTS SIO, option SISR, au lycée Marie Curie de Marseille (session 2027).",
+  presentation: "Je m'appelle Ilyès Haouara, j'ai 22 ans et je suis en 2ᵉ année de BTS SIO option SISR au lycée Marie Curie de Marseille.\n\nJ'ai choisi l'option SISR parce que je veux comprendre comment une infrastructure tient debout : le réseau, les serveurs, et la sécurité des accès. Cette année, j'ai monté l'infrastructure complète d'un studio fictif, le Studio Mistral : DNS, DHCP, serveur web, gestion de parc avec GLPI et OCS. Je l'ai fait une première fois sous Debian avec un pare-feu et une DMZ, puis refaite sous Ubuntu 22 à partir de VM clonables, avec un poste Linux, un poste Windows et l'accès SSH aux serveurs.\n\nMa veille technologique porte sur les passkeys (FIDO2) et la sécurité des comptes.",
+  technologies: [ // passe valide à true quand ton choix est fait
+    { nom: "Linux serveur (Debian, Ubuntu) : DNS BIND9, DHCP, Apache", valide: true },
+    { nom: "GLPI et OCS Inventory", valide: true },
+    { nom: "Cisco IOS (STP, EtherChannel, routage)", valide: true },
+    { nom: "Scripts Bash", valide: true },
+    { nom: "Active Directory (AD DS)", valide: false }
+  ],
+  depot: "", // lien vers ton dépôt Git
+  notes: []
+};
+
+// Le CV. Un champ vide s'affiche « à compléter » en brouillon et disparaît en aperçu jury.
+const CV = {
+  poste: "Technicien systèmes et réseaux en formation, en BTS SIO option SISR.",
+  contact: [
+    { libelle: "Ville", valeur: "Marseille" },
+    { libelle: "Âge", valeur: "22 ans" }
+  ],
+  formation: [
+    { quand: "2025 – 2027", titre: "BTS Services informatiques aux organisations, option SISR", ou: "Lycée Marie Curie, Marseille", detail: "En 2ᵉ année, examen à la session 2027." },
+    { quand: "2022", titre: "Baccalauréat général", ou: null, detail: "Spécialités sciences économiques et sociales (SES) et langues, littératures et cultures étrangères en anglais (LLCE anglais)." }
+  ],
+  experience: [
+    { statut: "prevu", quand: "Janv. – févr. 2027", titre: "Stage de 2ᵉ année, cinq semaines", ou: "", detail: "Du 18 janvier au 19 février 2027, en support ou en administration systèmes et réseaux." },
+    { quand: "", titre: "Stage de 1ʳᵉ année", ou: "GSM Corneille, atelier de réparation de téléphones et d'ordinateurs, Marseille", detail: "" }
+  ],
+  realise: ["R12", "R11", "R01"], // réalisations mises en avant sur le CV
+  competences: [
+    { groupe: "Systèmes", items: ["Debian 13", "Ubuntu 22.04", "Windows 11 (poste client)", "Bash", "OpenSSH"] },
+    { groupe: "Réseau", items: ["DNS BIND9", "DHCP isc", "netplan", "nftables", "Cisco IOS", "STP", "EtherChannel", "Routage statique", "Packet Tracer"] },
+    { groupe: "Services", items: ["Apache 2", "MariaDB", "GLPI 10 et 11", "OCS Inventory"] },
+    { groupe: "Virtualisation", items: ["VirtualBox : instantanés, clones liés, groupes"] },
+    { groupe: "Création graphique", items: ["Blender", "Lightroom", "Procreate", "Canva"] }
+  ],
+  langues: [
+    { langue: "Français", niveau: "" },
+    { langue: "Arabe", niveau: "lu et écrit" },
+    { langue: "Darija", niveau: "en apprentissage" },
+    { langue: "Anglais", niveau: "bon niveau à l'écrit et en compréhension" }
+  ],
+  certifications: [
+    { titre: "Certification Pix", statut: "prevu", detail: "à passer pendant l'année" },
+    { titre: "Parcours de certification Cisco", statut: "prevu", detail: "option à arrêter" }
+  ],
+  interets: ["Design graphique et direction artistique", "Entrepreneuriat"],
+  notes: [
+    "Si la structure du stage de janvier est trouvée, mets son nom dans la ligne du stage."
+  ]
+};
+
+const NOTES_GENERALES = [
+  "Avant l'épreuve : passer `BROUILLON` à `false`, vérifier chaque lien de preuve, garder une copie hors ligne du site.",
+  "Reporter les réalisations achevées sur le modèle officiel du tableau de synthèse (Excel de la circulaire)."
+];
+
+// Libellés officiels du Bloc 1, option SISR. Chaque compétence a sa couleur.
+const COMPETENCES = [
+  { code: "C1", couleur: "--rouge", texte: "#fff", titre: "Gérer le patrimoine informatique", sous: [
+    "Recenser et identifier les ressources numériques",
+    "Exploiter des référentiels, normes et standards adoptés par le prestataire informatique",
+    "Mettre en place et vérifier les niveaux d'habilitation associés à un service",
+    "Vérifier les conditions de la continuité d'un service informatique",
+    "Gérer des sauvegardes",
+    "Vérifier le respect des règles d'utilisation des ressources numériques"
+  ] },
+  { code: "C2", couleur: "--jaune", texte: "#141414", titre: "Répondre aux incidents et aux demandes d'assistance et d'évolution", sous: [
+    "Collecter, suivre et orienter des demandes",
+    "Traiter des demandes concernant les services réseau et système, applicatifs"
+  ] },
+  { code: "C3", couleur: "--rose", texte: "#141414", titre: "Développer la présence en ligne de l'organisation", sous: [
+    "Participer à la valorisation de l'image de l'organisation sur les médias numériques en tenant compte du cadre juridique et des enjeux économiques",
+    "Référencer les services en ligne de l'organisation et mesurer leur visibilité",
+    "Participer à l'évolution d'un site Web exploitant les données de l'organisation"
+  ] },
+  { code: "C4", couleur: "--cyan", texte: "#141414", titre: "Travailler en mode projet", sous: [
+    "Analyser les objectifs et les modalités d'organisation d'un projet",
+    "Planifier les activités",
+    "Évaluer les indicateurs de suivi d'un projet et analyser les écarts"
+  ] },
+  { code: "C5", couleur: "--bleu", texte: "#fff", titre: "Mettre à disposition des utilisateurs un service informatique", sous: [
+    "Réaliser les tests d'intégration et d'acceptation d'un service",
+    "Déployer un service",
+    "Accompagner les utilisateurs dans la mise en place d'un service"
+  ] },
+  { code: "C6", couleur: "--violet", texte: "#fff", titre: "Organiser son développement professionnel", sous: [
+    "Mettre en place son environnement d'apprentissage personnel",
+    "Mettre en œuvre des outils et stratégies de veille informationnelle",
+    "Gérer son identité professionnelle",
+    "Développer son projet professionnel"
+  ] }
+];
+
+// Les champs de la fiche de réalisation du dossier élève (séance 3).
+const CHAMPS = [
+  ["contexte", "Contexte de l'organisation"],
+  ["besoin", "Besoin ou problématique"],
+  ["objectif", "Objectif"],
+  ["environnement", "Environnement technique"],
+  ["technologies", "Technologies et versions"],
+  ["travail", "Travail personnel réalisé"],
+  ["difficulte", "Difficulté principale"],
+  ["diagnostic", "Diagnostic et raisonnement"],
+  ["solution", "Solution mise en œuvre"],
+  ["tests", "Tests réalisés"],
+  ["resultats", "Résultats obtenus"],
+  ["documentation", "Documentation produite"],
+  ["bilan", "Bilan : ce que j'ai appris, ce que je ferais autrement"]
+];
+
+const REALISATIONS = [
+  {
+    id: "R01",
+    titre: "Serveur web Apache sous Ubuntu, administré en SSH",
+    cadre: "Atelier de professionnalisation",
+    periode: "Septembre 2026",
+    statut: "fait",
+    competences: { C5: ["Déployer un service", "Réaliser les tests d'intégration et d'acceptation d'un service"] },
+    fiche: {
+      contexte: "Studio Mistral, studio de design graphique fictif, qui a besoin d'un site web interne.",
+      besoin: "Mettre en ligne un serveur web et pouvoir l'administrer à distance, sans être devant la machine.",
+      objectif: "Installer Ubuntu et Apache dans une VM, puis accéder au site et au serveur depuis l'hôte.",
+      environnement: "Machine virtuelle VirtualBox : Ubuntu 22.04.5 LTS Desktop, 2 vCPU, disque VDI de 25 Go avec LVM, carte réseau en NAT avec redirection de ports.",
+      technologies: "Apache 2.4.52, OpenSSH, VirtualBox (`VBoxManage`).",
+      travail: "J'ai créé la VM, installé Ubuntu puis Apache, configuré les redirections de ports dans VirtualBox et rédigé la procédure. L'activation de LVM a été faite par un camarade.",
+      difficulte: "Installation d'Ubuntu en échec à plusieurs reprises : commandes `apt` lancées dans la session live au lieu du système installé (overlay `/cow` saturé), `dpkg` interrompu faute d'espace, plantages de l'installateur Ubiquity (Errno 5), disque virtuel encombré de partitions d'essais précédents.",
+      diagnostic: "J'ai compris que je travaillais dans la session live, donc en mémoire, et pas sur le disque installé : c'est pour ça que l'espace se remplissait et que `dpkg` s'arrêtait. Les anciennes partitions empêchaient aussi l'installeur de finir.",
+      solution: "Réinstallation sur un disque VDI neuf de 25 Go, installation d'Apache, puis redirection des ports 8080 vers 80 (HTTP) et 2222 vers 22 (SSH).",
+      tests: "`systemctl status apache2` : service actif. `curl -I http://localhost` : réponse `HTTP/1.1 200 OK`. Page affichée dans le navigateur de l'hôte sur `localhost:8080`, connexion SSH depuis l'hôte par le port 2222.",
+      resultats: "Le site répond depuis l'hôte et le serveur s'administre en SSH.",
+      documentation: "Procédure d'installation rédigée à la première personne.",
+      bilan: "J'ai appris à vérifier sur quel système je travaille avant de lancer une commande. Je repartirais directement d'un disque neuf au lieu de réessayer sur un disque abimé."
+    },
+    preuves: [
+      { libelle: "Capture de `systemctl status apache2`", lien: "" },
+      { libelle: "Capture de `curl -I http://localhost`", lien: "" },
+      { libelle: "Procédure d'installation", lien: "" }
+    ],
+    notes: ["Travail personnel : préciser que l'activation de LVM a été faite par un camarade."]
+  },
+  {
+    id: "R03",
+    titre: "Annuaire Active Directory du studio",
+    cadre: "Atelier de professionnalisation, projet studio",
+    periode: "À venir",
+    statut: "prevu",
+    competences: {
+      C1: ["Mettre en place et vérifier les niveaux d'habilitation associés à un service"],
+      C5: ["Déployer un service"]
+    },
+    fiche: { technologies: "Windows Server, AD DS, DNS." },
+    preuves: [
+      { libelle: "Sortie de `dcdiag`", lien: "" },
+      { libelle: "Sortie de `gpresult /r` sur un poste du domaine", lien: "" }
+    ],
+    notes: []
+  },
+  {
+    id: "R04",
+    titre: "Création des comptes du studio par script PowerShell",
+    cadre: "Atelier de professionnalisation, projet studio",
+    periode: "À venir",
+    statut: "prevu",
+    competences: {
+      C1: ["Mettre en place et vérifier les niveaux d'habilitation associés à un service"],
+      C5: ["Déployer un service"]
+    },
+    fiche: { technologies: "PowerShell (module ActiveDirectory), fichier CSV." },
+    preuves: [],
+    notes: []
+  },
+  {
+    id: "R05",
+    titre: "GLPI : inventaire du parc et gestion des tickets",
+    cadre: "Atelier de professionnalisation, projet studio",
+    periode: "À venir",
+    statut: "prevu",
+    competences: {
+      C1: ["Recenser et identifier les ressources numériques"],
+      C2: ["Collecter, suivre et orienter des demandes", "Traiter des demandes concernant les services réseau et système, applicatifs"],
+      C5: ["Déployer un service"]
+    },
+    fiche: {},
+    preuves: [],
+    notes: ["GLPI et OCS sont montés dans R11 (GLPI 11) et R12 (GLPI 10) : l'inventaire est fait, les tickets restent à faire. Chaque panne réelle du labo devient un ticket (symptôme, diagnostic, résolution, capture)."]
+  },
+  {
+    id: "R06",
+    titre: "Site vitrine du studio",
+    cadre: "Atelier de professionnalisation, projet studio",
+    periode: "À venir",
+    statut: "prevu",
+    competences: {
+      C3: ["Participer à l'évolution d'un site Web exploitant les données de l'organisation"],
+      C5: ["Déployer un service"]
+    },
+    fiche: { technologies: "Apache, HTTPS." },
+    preuves: [],
+    notes: []
+  },
+  {
+    id: "R07",
+    titre: "Pilotage du projet d'infrastructure du studio",
+    cadre: "Atelier de professionnalisation, projet studio",
+    periode: "À venir",
+    statut: "prevu",
+    competences: {
+      C4: ["Analyser les objectifs et les modalités d'organisation d'un projet", "Planifier les activités", "Évaluer les indicateurs de suivi d'un projet et analyser les écarts"]
+    },
+    fiche: {},
+    preuves: [],
+    notes: ["Fiche contexte comme cahier des charges, tableau Kanban, compte rendu à chaque séance, historique Git."]
+  },
+  {
+    id: "R08",
+    titre: "Veille technologique : FIDO2 et WebAuthn (passkeys)",
+    cadre: "Fiche de veille VT-001",
+    periode: "Septembre 2026",
+    statut: "en-cours",
+    competences: { C6: ["Mettre en œuvre des outils et stratégies de veille informationnelle"] },
+    fiche: {},
+    preuves: [{ libelle: "Fiche VT-001", lien: "" }],
+    notes: []
+  },
+  {
+    id: "R09",
+    titre: "Portfolio en ligne",
+    cadre: "Préparation de l'épreuve E5",
+    periode: "Depuis septembre 2026",
+    statut: "en-cours",
+    competences: { C6: ["Gérer son identité professionnelle"] },
+    fiche: {},
+    preuves: [],
+    notes: ["C3 seulement si ton prof l'accepte, et pour ce que tu fais toi-même : publication, hébergement, mises à jour. Tu dois pouvoir expliquer comment le tableau de couverture se calcule."]
+  },
+  {
+    id: "R10",
+    titre: "Parcours de certification Cisco",
+    cadre: "Parcours de certification (EF3)",
+    periode: "Année 2026-2027",
+    statut: "prevu",
+    competences: { C6: ["Mettre en place son environnement d'apprentissage personnel", "Développer son projet professionnel"] },
+    fiche: {},
+    preuves: [],
+    notes: ["Option Cisco à arrêter."]
+  },
+  {
+    id: "R11",
+    titre: "Infrastructure du Studio Mistral sous Debian : pare-feu, DNS, DHCP, web, GLPI et OCS",
+    cadre: "Atelier de professionnalisation, projet studio (rendu du 26/11)",
+    periode: "25 et 26 novembre 2026",
+    statut: "fait",
+    competences: {
+      C1: ["Recenser et identifier les ressources numériques"],
+      C5: ["Déployer un service", "Réaliser les tests d'intégration et d'acceptation d'un service"]
+    },
+    fiche: {
+      contexte: "Studio Mistral, studio de design graphique fictif. Domaine interne `mistral.internal`.",
+      besoin: "Le studio a besoin d'un réseau qui distribue les adresses et résout les noms, d'un site web isolé dans une DMZ, et d'un inventaire de son parc.",
+      objectif: "Rendre DNS, DHCP, serveur web et pare-feu fonctionnels entre eux, avec GLPI et OCS pour la gestion de parc, et prouver chaque service par un test.",
+      environnement: "VirtualBox sur un PC x86 du lycée (PC n° 13, Ubuntu 22.04). Debian 13.8 amd64. LAN `192.168.10.0/24`, DMZ `192.168.20.0/24`. Six VM : srv-fw01 (pare-feu), srv-infra01 (`.10.11`, DNS et DHCP), srv-web01 (`.20.20`, en DMZ), srv-parc01 (`.10.30`, GLPI et OCS), pc-crea01 (Linux, réservé en `.10.50`), pc-crea02 (Windows 11 Entreprise éval, réservé en `.10.51`).",
+      technologies: "BIND9, isc-dhcp-server, Apache 2, MariaDB, PHP, GLPI 11, OCS Inventory 2.12.6, agent OCS Windows 2.11.0.1, VirtualBox 7.2.",
+      travail: "J'ai conçu le plan d'adressage (LAN et DMZ), créé une VM de base puis des clones, configuré chaque serveur, installé le poste Windows 11 et son agent OCS, puis réalisé les tests avec captures. Une partie des scripts d'installation a été préparée avec l'aide d'une IA ; je les ai lancés et vérifiés service par service.",
+      difficulte: "Quatre pannes : la validation DNSSEC échouait avec le redirecteur de VirtualBox (`10.0.2.3`) ; `/etc/resolv.conf` était vidé à chaque démarrage ; l'installeur d'OCS refusait la base ; le Secure Boot de VirtualBox refusait l'ISO de Windows 11.",
+      diagnostic: "Pour le DNS, `dig` répondait SERVFAIL : le redirecteur de VirtualBox ne gérait pas DNSSEC. Pour `resolv.conf`, j'ai redémarré les VM et vu que le fichier était réécrit vide par dhcpcd, donc la DMZ perdait la résolution de noms. Pour OCS, le message « Unknown column PRETTYVERSION » montrait que la base n'était pas à la bonne version.",
+      solution: "Redirecteurs DNS publics (9.9.9.9 et 1.1.1.1) à la place de `10.0.2.3`. Fichier `/etc/resolv.conf.head`, relu par dhcpcd au démarrage. Schéma OCS mis à jour jusqu'à la version 7082 et `sql_mode` adapté. Secure Boot désactivé sur la VM Windows (`modifynvram secureboot --disable`).",
+      tests: "Six tests validés avec captures : le poste reçoit son adresse, son DNS et sa passerelle par DHCP ; `dig` résout les noms de la zone ; la page du studio s'affiche par `www.mistral.internal` ; GLPI répond ; depuis la DMZ, GLPI, SSH, MariaDB et le ping vers le LAN sont bloqués ; les deux postes (Linux et Windows) apparaissent dans OCS.",
+      resultats: "Les services tiennent après un redémarrage complet des VM. Les deux postes clients sont inventoriés dans OCS.",
+      documentation: "Documentation d'installation, documentation de tests avec captures, tableau des adresses IP et document Contexte.",
+      bilan: "J'ai appris qu'un service qui marche ne suffit pas : il faut redémarrer et retester, car c'est là que la panne du `resolv.conf` est apparue. Je ferais autrement en écrivant la documentation au fur et à mesure, et en changeant tout de suite les mots de passe par défaut de GLPI et d'OCS."
+    },
+    preuves: [
+      { libelle: "Documentation d'installation Studio Mistral", lien: "" },
+      { libelle: "Documentation de tests Studio Mistral (captures)", lien: "" },
+      { libelle: "Tableau des adresses IP", lien: "" }
+    ],
+    notes: ["Relire les champs Travail, Diagnostic et Bilan : tu dois pouvoir expliquer chaque panne à l'oral.", "Les docs générées le 25/11 sont à relire et à mettre à jour pour la version x86 et le poste Windows."]
+  },
+  {
+    id: "R12",
+    titre: "Maquette Studio Mistral refaite sous Ubuntu 22.04, à partir de VM clonables",
+    cadre: "Atelier de professionnalisation, projet studio (consignes du 03/12)",
+    periode: "Du 3 au 10 décembre 2026",
+    statut: "fait",
+    competences: {
+      C1: ["Recenser et identifier les ressources numériques", "Vérifier les conditions de la continuité d'un service informatique"],
+      C5: ["Déployer un service", "Réaliser les tests d'intégration et d'acceptation d'un service"]
+    },
+    fiche: {
+      contexte: "Studio Mistral, studio de design graphique fictif. Domaine interne `mistral.internal`.",
+      besoin: "Le professeur demande des VM sous Ubuntu 22, sans pare-feu, et des VM vierges propres qu'on peut cloner pour refaire ou modifier un serveur rapidement.",
+      objectif: "Refaire DHCP, DNS, web, GLPI et OCS sous Ubuntu 22 à partir d'une VM vierge, inventorier les postes et les serveurs, et administrer les serveurs en SSH depuis le PC.",
+      environnement: "VirtualBox 7.2.16 sur le PC n° 13 du lycée. VM vierges « UBUNTU - Original » et « Debian - Original » (groupe Modèles vierges). « Clone de UBUNTU », avec son instantané « base-propre », sert de base aux clones liés : srv-infra01 (`192.168.10.11`), srv-web01 (`.20`), srv-parc01 (`.30`), le poste Linux pc-crea01, et le poste Windows 11 pc-crea03, clone lié du poste Windows d'origine. Réseau interne LAN-MISTRAL `192.168.10.0/24`, plus une carte NAT par serveur avec redirection SSH. VM rangées en groupes dans VirtualBox.",
+      technologies: "Ubuntu 22.04, netplan, isc-dhcp-server, BIND9, Apache 2, MariaDB, GLPI 10.0.27, OCS Inventory 2.12.6, agent OCS Windows 2.11.0.1, agent OCS Unix 2.8.0, OpenSSH, VirtualBox 7.2.16.",
+      travail: "J'ai créé l'instantané et les clones liés, donné une adresse fixe aux serveurs avec netplan, puis configuré DHCP et DNS sur srv-infra01, Apache sur srv-web01, GLPI et OCS sur srv-parc01. J'ai installé les agents OCS sur les postes et les serveurs, cloné le poste Windows, mis en place l'accès SSH du PC vers les serveurs et rangé les VM en groupes. J'ai suivi les commandes pas à pas avec l'aide d'une IA et vérifié chaque service ; les trois documents ont aussi été rédigés avec son aide.",
+      difficulte: "GLPI 11 ne s'installe pas avec le PHP 8.1 d'Ubuntu 22.04. Ensuite, l'interface d'OCS répondait par une erreur 403, les serveurs ne résolvaient pas les noms en `mistral.internal`, et le LAN n'avait plus d'accès à Internet depuis le retrait du pare-feu.",
+      diagnostic: "Pour GLPI, j'ai pris la dernière version 10 maintenue, compatible PHP 8.1. Pour le 403, j'ai relu la configuration d'Apache : en relançant `setup.sh`, j'avais tapé « y » à une question qui demandait un chemin, donc l'alias pointait vers `y/ocsreports`. Pour les noms, les serveurs utilisaient le DNS donné par leur carte NAT, pas celui du studio.",
+      solution: "GLPI 10.0.27. `setup.sh` relancé avec le bon chemin, `php-mbstring` ajouté, exception `ocsinventory|ocsreports` dans `glpi.conf`, `install.php` retiré. Agents des serveurs lancés avec `--server http://192.168.10.30/ocsinventory`. Poste Linux passé en NAT le temps d'installer son agent, puis remis sur LAN-MISTRAL. Clone Windows renommé pc-crea03, avec de nouvelles adresses MAC et son `ocsinventory.dat` supprimé pour qu'il ait sa propre identité dans OCS.",
+      tests: "Six tests validés avec captures : le poste reçoit `192.168.10.100` par DHCP ; `glpi.mistral.internal` se résout en `192.168.10.30` ; la page du studio s'affiche ; GLPI s'ouvre depuis le poste Windows ; OCS affiche les cinq machines ; `ssh -p 2211`, `-p 2212` et `-p 2213` vers `127.0.0.1` ouvrent les trois serveurs depuis le PC.",
+      resultats: "Maquette complète le 10 décembre : trois serveurs, un poste Linux et un poste Windows, tous inventoriés dans OCS. Chaque serveur se recrée à partir du clone, sans réinstaller Ubuntu.",
+      documentation: "Contexte, installation et tests du Studio Mistral sous Ubuntu, en Word, avec captures.",
+      bilan: "Le clone fait gagner beaucoup de temps, mais il copie tout : mes trois serveurs ont la même clé d'hôte SSH. La prochaine fois, je régénère les clés SSH et l'identité de chaque clone juste après l'avoir créé."
+    },
+    preuves: [
+      { libelle: "Contexte du Studio Mistral (Ubuntu)", lien: "" },
+      { libelle: "Installation du Studio Mistral (Ubuntu)", lien: "" },
+      { libelle: "Tests du Studio Mistral (Ubuntu), avec captures", lien: "" }
+    ],
+    notes: ["Relire les trois documents Word avant de les rendre à Benito.", "Régénérer les clés d'hôte SSH des trois serveurs clonés (`ssh-keygen -A` après suppression des anciennes) : le jury peut poser la question."]
+  }
+];
+
+const VEILLE = [
+  {
+    id: "VT-001",
+    titre: "FIDO2 / WebAuthn (passkeys) : l'authentification résistante à l'hameçonnage appliquée aux accès administrateurs",
+    date: "14/09/2026",
+    theme: "Cybersécurité, authentification",
+    statut: "fait",
+    resume: "Un mot de passe ou un code SMS est un secret partagé : un faux site peut le voler et le rejouer, même en temps réel. Une passkey est une paire de clés : la clé privée ne quitte jamais l'appareil, et l'appareil refuse de signer pour un autre domaine que le vrai. C'est pourquoi elle résiste à l'hameçonnage. Je l'applique aux comptes administrateurs, car un seul compte admin volé donne tout le système. Actualité suivie : le W3C a publié WebAuthn niveau 3 comme Recommandation le 25/08/2026, et la FIDO Alliance mesure une hausse de l'usage des passkeys (indice du 15/10/2026).",
+    sources: [
+      "W3C, Web Authentication, niveau 3",
+      "FIDO Alliance, spécifications CTAP2",
+      "NIST SP 800-63B",
+      "ANSSI, recommandations sur l'authentification multifacteur",
+      "CERT-FR"
+    ],
+    lien: "",
+    notes: ["Ajouter le lien vers la fiche VT-001."]
+  }
+];
+
+const STAGES = [
+  {
+    titre: "Stage de 1ʳᵉ année",
+    periode: "",
+    statut: "fait",
+    structure: "GSM Corneille, atelier de réparation de téléphones et d'ordinateurs, Marseille",
+    missions: "",
+    bilan: "",
+    notes: ["Ajouter les dates et les missions, et vérifier que l'attestation de stage signée est dans le dossier : sans elle, le dossier est déclaré non valide."]
+  },
+  {
+    titre: "Stage de 2ᵉ année",
+    periode: "Du 18 janvier au 19 février 2027, cinq semaines",
+    statut: "prevu",
+    structure: "",
+    missions: "",
+    bilan: "",
+    notes: ["Structure d'accueil à trouver. Viser une structure où tu traites de vraies demandes d'utilisateurs (C2)."]
+  }
+];
+
+const STAGES_NOTES = [];
+
+const PROJETS = [
+  {
+    titre: "Infrastructure d'un studio de design graphique",
+    cadre: "Atelier de professionnalisation, jeudi après-midi",
+    periode: "Année 2026-2027",
+    bloc: "Bloc 1",
+    statut: "en-cours",
+    description: "Conception et mise en place de l'infrastructure du Studio Mistral : DNS, DHCP, serveur web, gestion de parc avec GLPI et OCS. D'abord sous Debian avec un pare-feu et une DMZ, puis sous Ubuntu 22 sans pare-feu, à partir de VM clonables, à la demande du professeur.",
+    realisations: ["R11", "R12", "R03", "R04", "R05", "R06", "R07"],
+    notes: ["Nom figé : Studio Mistral, domaine `mistral.internal`. Effectif à figer : 20 personnes (08/10) ou 12 personnes (18/11) selon les documents."]
+  },
+  {
+    titre: "Serveur web Apache sous Ubuntu",
+    cadre: "Atelier de professionnalisation",
+    periode: "Septembre 2026",
+    bloc: "Bloc 1",
+    statut: "fait",
+    description: "Installation d'Ubuntu 22.04.5 LTS dans VirtualBox, puis d'Apache, avec redirection des ports 8080 vers 80 et 2222 vers 22 pour y accéder depuis l'hôte.",
+    realisations: ["R01"],
+    notes: []
+  },
+  {
+    titre: "Scripts Bash : taille.sh, journaux.sh et comptes.sh",
+    cadre: "TP noté de SISR",
+    periode: "Décembre 2026",
+    bloc: "Bloc 2",
+    statut: "en-cours",
+    description: "Trois scripts avec codes de retour : `taille.sh` dit si un nom est un fichier, un dossier ou n'existe pas ; `journaux.sh` compte les lignes des fichiers `.log` ; `comptes.sh` cherche un identifiant dans `comptes.txt` avec `grep` et `cut`. Rendu sous forme d'archive `.tar.gz`.",
+    realisations: [],
+    notes: ["Au 10/12, `taille.sh` et `journaux.sh` marchent ; `comptes.sh` était incomplet et l'archive restait à refaire. Rendu non vu."]
+  },
+  {
+    titre: "Accès SSH entre deux machines virtuelles",
+    cadre: "TP de SISR",
+    periode: "Septembre 2026",
+    bloc: "Bloc 2",
+    statut: "en-cours",
+    description: "Réseau interne VirtualBox (`lan-ssh`) avec les adresses fixes `192.168.100.1/24` et `192.168.100.2/24`, et clonage de la VM.",
+    realisations: [],
+    notes: ["Clone à finaliser : nom d'hôte, redirections de ports héritées, clés d'hôte SSH à régénérer."]
+  },
+  {
+    titre: "Routage statique sous Packet Tracer, TD 03 et TD 04",
+    cadre: "TD de SISR",
+    periode: "Septembre 2026",
+    bloc: "Bloc 2",
+    statut: "en-cours",
+    description: "TD 03 : trois routeurs, quatre commutateurs et cinq postes sur cinq réseaux IP. TD 04 : une DMZ, quatre LAN et un routeur qui simule Internet.",
+    realisations: [],
+    notes: ["TD 04 en cours au 25/09."]
+  },
+  {
+    titre: "STP et EtherChannel sous Cisco Packet Tracer, TP 07",
+    cadre: "TP de SISR",
+    periode: "Novembre 2026",
+    bloc: "Bloc 2",
+    statut: "fait",
+    description: "Mise en place du protocole STP, qui bloque un lien en double pour éviter les boucles entre commutateurs, puis agrégation de plusieurs liens en un seul lien logique avec EtherChannel. Compte rendu rendu le 17/11/2026.",
+    realisations: [],
+    notes: []
+  }
+];
+
+const DOCUMENTS = [
+  { titre: "Procédure d'installation d'Apache sous Ubuntu", statut: "en-cours", etat: "À corriger", lien: "", notes: ["RAM : 4096 Mo indiqués, 5666 Mo constatés sur la VM le 24/09."] },
+  { titre: "Fiche de veille VT-001", statut: "en-cours", etat: "", lien: "", notes: [] },
+  { titre: "Fiche contexte du Studio Mistral (Debian)", statut: "fait", etat: "Rendue le 26/11", lien: "", notes: ["Effectif à harmoniser avec les autres documents."] },
+  { titre: "Documentation d'installation du Studio Mistral (Debian)", statut: "en-cours", etat: "À relire", lien: "", notes: ["Mettre à jour pour le PC x86 et le poste Windows."] },
+  { titre: "Documentation de tests du Studio Mistral (Debian)", statut: "en-cours", etat: "À relire", lien: "", notes: [] },
+  { titre: "Contexte du Studio Mistral (Ubuntu)", statut: "en-cours", etat: "Complet, à relire", lien: "", notes: [] },
+  { titre: "Installation du Studio Mistral (Ubuntu)", statut: "en-cours", etat: "Complète avec captures, à relire", lien: "", notes: [] },
+  { titre: "Tests du Studio Mistral (Ubuntu)", statut: "en-cours", etat: "Six tests avec captures, à relire", lien: "", notes: [] },
+  { titre: "Tableau des adresses IP", statut: "fait", etat: "", lien: "", notes: [] }
+];
+
+const PROJET_PRO = {
+  objectif: "Après le BTS, je veux travailler sur l'infrastructure et la sécurité des systèmes, et m'en servir pour mes propres projets d'entreprise.",
+  aDevelopper: "La sécurité des accès (authentification forte, durcissement des serveurs), Active Directory, et l'automatisation par scripts.",
+  etapes: [{ titre: "Certification Cisco", detail: "parcours de certification (EF3)", lien: "#R10" }],
+  notes: []
+};
+
+/* =====================================================================
+   AFFICHAGE : rien à modifier en dessous pour ajouter du contenu.
+   ===================================================================== */
+
+const LIBELLES = {
+  realisation: { "fait": "Réalisée", "en-cours": "En cours", "prevu": "Prévue" },
+  veille: { "fait": "Terminée", "en-cours": "En cours", "prevu": "Prévue" },
+  stage: { "fait": "Effectué", "en-cours": "En cours", "prevu": "Prévu" },
+  projet: { "fait": "Terminé", "en-cours": "En cours", "prevu": "Prévu" },
+  document: { "fait": "À jour", "en-cours": "En cours", "prevu": "À rédiger" },
+  certif: { "fait": "Obtenue", "en-cours": "En cours", "prevu": "Prévue" }
+};
+
+// Couleur de chaque rubrique : fond du bandeau et couleur du texte posé dessus.
+const COULEURS = {
+  rouge: ["--rouge", "#fff"], bleu: ["--bleu", "#fff"], jaune: ["--jaune", "#141414"], rose: ["--rose", "#141414"],
+  cyan: ["--cyan", "#141414"], violet: ["--violet", "#fff"], orange: ["--orange", "#141414"], noir: ["--noir", "#fff"]
+};
+
+let brouillon = BROUILLON;
+let filtre = null;
+
+const $ = (s) => document.querySelector(s);
+
+function esc(t) {
+  return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+// Typographie française : apostrophe courbe, espaces insécables avant : ; ! ? et dans les guillemets.
+function typo(t) {
+  return t
+    .replace(/&#39;/g, "’").replace(/'/g, "’")
+    .replace(/« /g, "« ").replace(/ »/g, " »")
+    .replace(/ :/g, " :")
+    .replace(/ ([;!?])/g, " $1");
+}
+
+// Échappe le texte, applique la typographie et transforme les `backquotes` en code.
+function fmt(t) {
+  if (!t) return "";
+  return String(t).split("`").map((b, i) => (i % 2 ? `<code>${esc(b)}</code>` : typo(esc(b)))).join("");
+}
+
+const comp = (code) => COMPETENCES.find((c) => c.code === code);
+const styleComp = (c) => `--k:var(${c.couleur});--kt:${c.texte}`;
+const visible = (e) => brouillon || e.statut === "fait";
+const rien = (t) => `<p class="prose">${fmt(t)}</p>`;
+const vide = (t) => (brouillon ? `<span class="vide">${fmt(t || "à compléter")}</span>` : "");
+const etat = (type, s) => `<span class="etat"><span class="case ${s}" aria-hidden="true"></span>${LIBELLES[type][s]}</span>`;
+const notesHTML = (n) => (brouillon && n && n.length ? n.map((x) => `<p class="note">${fmt(x)}</p>`).join("") : "");
+const realisationVisible = (id) => REALISATIONS.some((r) => r.id === id && visible(r));
+
+function champ(libelle, valeur) {
+  if (!valeur && !brouillon) return "";
+  return `<p><span class="libelle">${fmt(libelle + " :")}</span> ${valeur ? fmt(valeur) : vide()}</p>`;
+}
+
+function champBloc(titre, valeur, consigne) {
+  if (!valeur && !brouillon) return "";
+  const corps = valeur ? valeur.split(/\n\s*\n/).map((p) => `<p>${fmt(p)}</p>`).join("") : `<p class="vide">${fmt(consigne)}</p>`;
+  return `<h3>${fmt(titre)}</h3><div class="prose">${corps}</div>`;
+}
+
+function rendreAFaire() {
+  const section = $("#a-faire");
+  section.hidden = !brouillon;
+  if (!brouillon) return;
+  const points = [];
+  NOTES_GENERALES.forEach((n) => points.push(["Général", n]));
+  CV.notes.forEach((n) => points.push(["CV", n, "#cv"]));
+  COMPETENCES.forEach((c) => {
+    const n = REALISATIONS.filter((r) => r.statut === "fait" && r.competences[c.code]).length;
+    if (n < 2) points.push([c.code, `${n} réalisation${n > 1 ? "s" : ""} achevée${n > 1 ? "s" : ""} sur les deux visées.`, "#competences"]);
+  });
+  REALISATIONS.forEach((r) => {
+    if (r.statut !== "prevu") {
+      const v = CHAMPS.filter(([k]) => !r.fiche[k]).length;
+      if (v) points.push([r.id, `${v} champ${v > 1 ? "s" : ""} sur ${CHAMPS.length} à remplir dans la fiche.`, "#" + r.id]);
+      if (!r.preuves.some((p) => p.lien)) points.push([r.id, "Aucune preuve en ligne.", "#" + r.id]);
+    }
+    r.notes.forEach((n) => points.push([r.id, n, "#" + r.id]));
+  });
+  VEILLE.forEach((v) => v.notes.forEach((n) => points.push([v.id, n, "#" + v.id])));
+  STAGES_NOTES.forEach((n) => points.push(["Stages", n, "#stages"]));
+  STAGES.forEach((s) => s.notes.forEach((n) => points.push(["Stages", n, "#stages"])));
+  PROJETS.forEach((p) => p.notes.forEach((n) => points.push(["Projets", n, "#projets"])));
+  DOCUMENTS.forEach((d) => d.notes.forEach((n) => points.push(["Documentation", n, "#documentation"])));
+  PROFIL.notes.forEach((n) => points.push(["Profil", n, "#accueil"]));
+  PROJET_PRO.notes.forEach((n) => points.push(["Projet pro", n, "#projet-pro"]));
+  const t = points.length;
+  $("#compte-afaire").innerHTML = fmt(`${t} point${t > 1 ? "s" : ""} ouvert${t > 1 ? "s" : ""}. Cette liste disparaît en aperçu jury et quand \`BROUILLON\` passe à \`false\`.`);
+  $("#liste-afaire").innerHTML = points.map(([s, txt, l]) =>
+    `<li>${l ? `<a href="${l}">${esc(s)}</a>` : `<span>${esc(s)}</span>`}<span>${fmt(txt)}</span></li>`).join("");
+}
+
+function rendreProfil() {
+  const techs = PROFIL.technologies.filter((t) => brouillon || t.valide);
+  let h = champBloc("Présentation", PROFIL.presentation, "Présentation professionnelle de 10 à 15 lignes à écrire.");
+  if (techs.length) h += `<h3>Technologies à maîtriser</h3><ul>${techs.map((t) => `<li>${fmt(t.nom)}${t.valide ? "" : ' <span class="vide">à valider</span>'}</li>`).join("")}</ul>`;
+  if (PROFIL.depot) h += `<p><span class="libelle">Dépôt Git :</span> <a href="${esc(PROFIL.depot)}">${esc(PROFIL.depot)}</a></p>`;
+  else if (brouillon) h += `<p class="vide">Lien du dépôt Git à ajouter.</p>`;
+  h += notesHTML(PROFIL.notes);
+  $("#bloc-profil").innerHTML = h;
+}
+
+function ligneCV(e) {
+  if (!brouillon && (!e.titre || e.statut === "prevu")) return "";
+  const detailVide = !e.detail && !e.quand && !e.ou;
+  if (!brouillon && detailVide) return "";
+  return `<div class="ligne"><span class="quand">${e.quand ? fmt(e.quand) : vide("année ?")}</span><div><strong>${fmt(e.titre)}</strong>${e.ou ? `<span class="ou">${fmt(e.ou)}</span>` : brouillon && e.ou !== null ? vide("établissement à compléter") : ""}${e.detail ? `<p>${fmt(e.detail)}</p>` : ""}</div></div>`;
+}
+
+function rendreCV() {
+  $("#cv-nom").textContent = PROFIL.nom;
+  $("#cv-poste").innerHTML = fmt(CV.poste);
+  $("#cv-contact").innerHTML = CV.contact.filter((c) => brouillon || c.valeur)
+    .map((c) => `<li><span style="opacity:.75">${fmt(c.libelle)}</span> ${c.valeur ? fmt(c.valeur) : '<span style="color:#ffd02e;font-style:italic">à compléter</span>'}</li>`).join("");
+  $("#cv-formation").innerHTML = CV.formation.map(ligneCV).join("");
+  $("#cv-experience").innerHTML = CV.experience.map(ligneCV).join("");
+  $("#cv-realise").innerHTML = CV.realise.map((id) => REALISATIONS.find((r) => r.id === id)).filter((r) => r && visible(r))
+    .map((r) => `<div class="ligne"><span class="quand">${esc(r.id)}</span><div><strong><a href="#${r.id}">${fmt(r.titre)}</a></strong><span class="ou">${fmt(r.periode)}</span>${r.fiche.resultats ? `<p>${fmt(r.fiche.resultats)}</p>` : ""}</div></div>`).join("");
+  $("#cv-competences").innerHTML = CV.competences.map((g) => `<div class="groupe"><strong>${fmt(g.groupe)}</strong><ul class="puces">${g.items.map((i) => `<li>${fmt(i)}</li>`).join("")}</ul></div>`).join("");
+  $("#cv-langues").innerHTML = `<ul class="simple">${CV.langues.filter((l) => brouillon || l.niveau || l.langue === "Français")
+    .map((l) => `<li><strong>${fmt(l.langue)}</strong>${l.niveau ? fmt(" : " + l.niveau) : l.langue === "Français" ? "" : " " + vide("niveau à compléter")}</li>`).join("")}</ul>`;
+  const certifs = CV.certifications.filter(visible);
+  $("#cv-certifs").innerHTML = certifs.length
+    ? `<ul class="simple">${certifs.map((c) => `<li><strong>${fmt(c.titre)}</strong> <span class="libelle">${fmt(c.detail)}</span> ${etat("certif", c.statut)}</li>`).join("")}</ul>`
+    : rien("Aucune certification obtenue pour l'instant.");
+  $("#cv-interets").innerHTML = `<ul class="simple">${CV.interets.map((i) => `<li>${fmt(i)}</li>`).join("")}</ul>`;
+  $("#cv-notes").innerHTML = notesHTML(CV.notes);
+}
+
+function rendreMatrice() {
+  const lignes = REALISATIONS.filter(visible);
+  const tete = `<thead><tr><th scope="col">Réalisation</th>${COMPETENCES.map((c) => `<th scope="col" style="background:var(${c.couleur});color:${c.texte}"><abbr title="${esc(typo(c.titre))}" style="text-decoration:none">${c.code}</abbr></th>`).join("")}</tr></thead>`;
+  const corps = lignes.length
+    ? lignes.map((r) => `<tr><th scope="row"><a href="#${r.id}"><span class="id">${r.id}</span><span class="mt">${fmt(r.titre)}</span></a></th>${COMPETENCES.map((c) => `<td>${r.competences[c.code] ? `<span class="case ${r.statut}" style="${styleComp(c)}" role="img" aria-label="${c.code}, ${LIBELLES.realisation[r.statut]}"></span>` : ""}</td>`).join("")}</tr>`).join("")
+    : `<tr><td colspan="${COMPETENCES.length + 1}" class="aucune">${fmt("Aucune réalisation achevée pour l'instant.")}</td></tr>`;
+  const faites = COMPETENCES.map((c) => REALISATIONS.filter((r) => r.statut === "fait" && r.competences[c.code]).length);
+  let pied = `<tr><th scope="row">Réalisations achevées</th>${faites.map((n) => `<td class="${brouillon && n < 2 ? "manque" : ""}">${n}</td>`).join("")}</tr>`;
+  if (brouillon) {
+    const autres = COMPETENCES.map((c) => REALISATIONS.filter((r) => r.statut !== "fait" && r.competences[c.code]).length);
+    pied += `<tr><th scope="row">En cours ou prévues</th>${autres.map((n) => `<td>${n}</td>`).join("")}</tr>`;
+  }
+  $("#matrice").innerHTML = `<caption class="sr">Compétences du Bloc 1 mobilisées par chaque réalisation</caption>${tete}<tbody>${corps}</tbody><tfoot>${pied}</tfoot>`;
+  const couvertes = faites.filter((n) => n > 0).length;
+  let s = `${couvertes} compétence${couvertes > 1 ? "s" : ""} sur 6 couverte${couvertes > 1 ? "s" : ""} par au moins une réalisation achevée.`;
+  if (brouillon) s += " Objectif : deux réalisations achevées par compétence.";
+  $("#synthese").innerHTML = fmt(s);
+  const statuts = brouillon ? ["fait", "en-cours", "prevu"] : ["fait"];
+  $("#legende").innerHTML = statuts.map((st) => `<span><span class="case ${st}" aria-hidden="true"></span>${brouillon ? LIBELLES.realisation[st] : "Compétence mobilisée"}</span>`).join("");
+}
+
+function rendreReferentiel() {
+  $("#referentiel").innerHTML = COMPETENCES.map((c) =>
+    `<div class="ref" style="${styleComp(c)}"><h4>${c.code} ${fmt(c.titre)}</h4><ul>${c.sous.map((s) => `<li>${fmt(s)}</li>`).join("")}</ul></div>`).join("");
+}
+
+function rendreFiltres() {
+  const boutons = [["", "Toutes", ""]].concat(COMPETENCES.map((c) => [c.code, c.code, styleComp(c)]));
+  $("#filtres").innerHTML = boutons.map(([code, lib, st]) => {
+    const c = comp(code);
+    return `<button type="button" id="filtre-${code || "toutes"}" data-code="${code}" aria-pressed="${(filtre || "") === code}"${st ? ` style="${st}"` : ""}${c ? ` title="${esc(typo(c.titre))}"` : ""}>${lib}</button>`;
+  }).join("");
+}
+
+function ficheHTML(r) {
+  const champs = CHAMPS.map(([k, lib]) => {
+    const v = r.fiche[k];
+    if (!v && !brouillon) return "";
+    return `<dt>${fmt(lib)}</dt><dd>${v ? fmt(v) : '<span class="vide">À compléter</span>'}</dd>`;
+  }).join("");
+  const comps = Object.entries(r.competences).map(([code, sous]) => {
+    const c = comp(code);
+    return `<li><span class="comp" style="${styleComp(c)}">${code}</span> ${fmt(c.titre)}${sous.length ? `<ul>${sous.map((s) => `<li>${fmt(s)}</li>`).join("")}</ul>` : ""}</li>`;
+  }).join("");
+  const pv = r.preuves.filter((p) => brouillon || p.lien);
+  let preuves = "";
+  if (pv.length) preuves = `<ul class="preuves">${pv.map((p) => `<li>${p.lien ? `<a href="${esc(p.lien)}">${fmt(p.libelle)}</a>` : `${fmt(p.libelle)} <span class="vide">lien à ajouter</span>`}</li>`).join("")}</ul>`;
+  else if (brouillon) preuves = '<p class="vide">Aucune preuve déposée.</p>';
+  return `<details class="fiche" id="${r.id}">
+    <summary><span class="resume">
+      <span class="id">${r.id}</span>
+      <span class="rt">${fmt(r.titre)}</span>
+      <span class="chev" aria-hidden="true"></span>
+      <span class="rmeta">${Object.keys(r.competences).map((k) => `<span class="comp" style="${styleComp(comp(k))}">${k}</span>`).join("")}${etat("realisation", r.statut)}<span>${fmt(r.periode)}</span><span>${fmt(r.cadre)}</span></span>
+    </span></summary>
+    <div class="fcorps">
+      <dl class="champs">${champs}<dt>Compétences mobilisées</dt><dd><ul style="list-style:none;padding:0;margin:0;display:grid;gap:.5rem">${comps}</ul></dd></dl>
+      ${preuves ? `<h3>Preuves</h3>${preuves}` : ""}
+      ${notesHTML(r.notes)}
+    </div>
+  </details>`;
+}
+
+function rendreRealisations() {
+  const l = REALISATIONS.filter(visible).filter((r) => !filtre || r.competences[filtre]);
+  $("#liste-realisations").innerHTML = l.length ? l.map(ficheHTML).join("")
+    : rien(filtre ? `Aucune réalisation pour ${filtre} pour l'instant.` : "Aucune réalisation achevée pour l'instant.");
+}
+
+function rendreVeille() {
+  const l = VEILLE.filter(visible);
+  $("#liste-veille").innerHTML = l.length ? l.map((v) => `
+    <article class="element" id="${v.id}">
+      <h3><span class="id">${esc(v.id)}</span> ${fmt(v.titre)}</h3>
+      <p class="emeta">${etat("veille", v.statut)}<span>${fmt(v.theme)}</span><span>${fmt("Fiche ouverte le " + v.date)}</span></p>
+      ${v.resume ? `<p class="prose">${fmt(v.resume)}</p>` : brouillon ? '<p class="vide">Résumé à écrire.</p>' : ""}
+      ${v.sources.length ? `<p class="libelle" style="margin:0">Sources principales</p><ul class="sources">${v.sources.map((s) => `<li>${fmt(s)}</li>`).join("")}</ul>` : ""}
+      ${v.lien ? `<p><a href="${esc(v.lien)}">Lire la fiche complète</a></p>` : brouillon ? '<p class="vide">Lien vers la fiche à ajouter.</p>' : ""}
+      ${notesHTML(v.notes)}
+    </article>`).join("") : rien("Aucune fiche de veille terminée pour l'instant.");
+}
+
+function rendreStages() {
+  const l = STAGES.filter(visible);
+  const h = l.length ? l.map((s) => `
+    <article class="element">
+      <h3>${fmt(s.titre)}</h3>
+      <p class="emeta">${etat("stage", s.statut)}<span>${s.periode ? fmt(s.periode) : vide("dates à compléter")}</span></p>
+      ${champ("Structure d'accueil", s.structure)}
+      ${champ("Missions", s.missions)}
+      ${champ("Bilan", s.bilan)}
+      ${notesHTML(s.notes)}
+    </article>`).join("") : rien("Aucun stage achevé pour l'instant.");
+  $("#liste-stages").innerHTML = h + notesHTML(STAGES_NOTES);
+}
+
+function rendreProjets() {
+  const l = PROJETS.filter(visible);
+  $("#liste-projets").innerHTML = l.length ? l.map((p) => {
+    const liees = p.realisations.filter(realisationVisible);
+    return `
+    <article class="element">
+      <h3>${fmt(p.titre)}</h3>
+      <p class="emeta">${etat("projet", p.statut)}<span>${fmt(p.cadre)}</span><span>${fmt(p.periode)}</span>${p.bloc === "Bloc 2" ? `<span class="hors">${fmt("Bloc 2, hors tableau E5")}</span>` : ""}</p>
+      ${p.description ? `<p class="prose">${fmt(p.description)}</p>` : brouillon ? '<p class="vide">Description à écrire.</p>' : ""}
+      ${liees.length ? `<p><span class="libelle">${fmt("Réalisations liées :")}</span> ${liees.map((id) => `<a href="#${id}">${id}</a>`).join(", ")}</p>` : ""}
+      ${notesHTML(p.notes)}
+    </article>`;
+  }).join("") : rien("Aucun projet terminé pour l'instant.");
+}
+
+function rendreDocuments() {
+  const l = DOCUMENTS.filter(visible);
+  $("#liste-documents").innerHTML = l.length ? l.map((d) => `
+    <article class="element">
+      <h3>${d.lien ? `<a href="${esc(d.lien)}">${fmt(d.titre)}</a>` : fmt(d.titre)}</h3>
+      <p class="emeta">${etat("document", d.statut)}${d.etat ? `<span>${fmt(d.etat)}</span>` : ""}</p>
+      ${!d.lien && brouillon ? '<p class="vide">Lien à ajouter.</p>' : ""}
+      ${notesHTML(d.notes)}
+    </article>`).join("") : rien("Aucun document publié pour l'instant.");
+}
+
+function rendreProjetPro() {
+  const p = PROJET_PRO;
+  let h = champBloc("Objectif professionnel", p.objectif, "Objectif professionnel à écrire.");
+  h += champBloc("Compétences à développer", p.aDevelopper, "Compétences à développer à écrire.");
+  if (p.etapes.length) {
+    h += `<h3>Plan de progression</h3><ul>${p.etapes.map((e) => {
+      const t = e.lien && realisationVisible(e.lien.slice(1)) ? `<a href="${e.lien}">${fmt(e.titre)}</a>` : fmt(e.titre);
+      return `<li>${t}${e.detail ? fmt(" : " + e.detail) : ""}</li>`;
+    }).join("")}</ul>`;
+  }
+  h += notesHTML(p.notes);
+  $("#bloc-projet-pro").innerHTML = h;
+}
+
+function toutRendre() {
+  $("#nom").textContent = PROFIL.nom;
+  $("#marque").textContent = PROFIL.nom;
+  $("#accroche").innerHTML = fmt(PROFIL.accroche);
+  $("#maj").innerHTML = fmt("Mis à jour le " + MISE_A_JOUR + ".");
+  rendreAFaire();
+  rendreProfil();
+  rendreCV();
+  rendreMatrice();
+  rendreReferentiel();
+  rendreFiltres();
+  rendreRealisations();
+  rendreVeille();
+  rendreStages();
+  rendreProjets();
+  rendreDocuments();
+  rendreProjetPro();
+  $("#pied").innerHTML = fmt(`Portfolio du dossier numérique de l'épreuve E5 (support et mise à disposition de services informatiques), BTS SIO, session 2027. Mis à jour le ${MISE_A_JOUR}.`);
+}
+
+// Ouvre la fiche visée par un lien interne (#R01…), même si un filtre la masquait.
+function ouvrirFiche(id) {
+  let cible = document.getElementById(id);
+  if (!cible && filtre && REALISATIONS.some((r) => r.id === id)) {
+    filtre = null; rendreFiltres(); rendreRealisations();
+    cible = document.getElementById(id);
+  }
+  if (cible && cible.tagName === "DETAILS") cible.open = true;
+}
+
+$("#filtres").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  filtre = b.dataset.code || null;
+  rendreFiltres(); rendreRealisations();
+});
+
+document.addEventListener("click", (e) => {
+  const l = e.target.closest('a[href^="#"]');
+  if (l && l.getAttribute("href").length > 1) ouvrirFiche(decodeURIComponent(l.getAttribute("href").slice(1)));
+});
+
+// Une page par rubrique, comme un site : le lien du menu change la page affichée.
+const PAGES = {
+  accueil: ["accueil", "a-faire", "profil"],
+  cv: ["cv"],
+  competences: ["competences"],
+  realisations: ["realisations"],
+  veille: ["veille"],
+  stages: ["stages"],
+  projets: ["projets"],
+  documentation: ["documentation"],
+  "projet-pro": ["projet-pro"]
+};
+const COULEUR_PAGE = { accueil: "rouge", cv: "noir", competences: "bleu", realisations: "jaune", veille: "rose", stages: "cyan", projets: "violet", documentation: "orange", "projet-pro": "bleu" };
+
+document.querySelectorAll("main > section[data-c]").forEach((s) => {
+  const [v, t] = COULEURS[s.dataset.c];
+  s.style.setProperty("--c", `var(${v})`);
+  s.style.setProperty("--t", t);
+});
+
+function pageDe(c) {
+  if (PAGES[c]) return c;
+  if (REALISATIONS.some((r) => r.id === c)) return "realisations";
+  if (VEILLE.some((v) => v.id === c)) return "veille";
+  return "accueil";
+}
+function afficherPage() {
+  const cible = decodeURIComponent(location.hash.slice(1));
+  const page = pageDe(cible);
+  const [v, t] = COULEURS[COULEUR_PAGE[page]];
+  document.documentElement.style.setProperty("--page", `var(${v})`);
+  document.documentElement.style.setProperty("--sur", t);
+  document.querySelectorAll("main > section").forEach((s) => s.classList.toggle("cachee", !PAGES[page].includes(s.id)));
+  document.querySelectorAll(".barre nav a").forEach((a) => {
+    if (a.getAttribute("href") === "#" + page) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  if (!cible || PAGES[cible]) window.scrollTo(0, 0);
+  else { ouvrirFiche(cible); const el = document.getElementById(cible); if (el) el.scrollIntoView(); }
+}
+window.addEventListener("hashchange", afficherPage);
+
+if (BROUILLON) {
+  const b = $("#mode");
+  b.hidden = false;
+  b.addEventListener("click", () => {
+    brouillon = !brouillon;
+    b.setAttribute("aria-pressed", String(!brouillon));
+    b.textContent = brouillon ? "Aperçu jury" : "Retour au brouillon";
+    $("#apercu").hidden = brouillon;
+    toutRendre();
+  });
+}
+
+// À l'impression (copie PDF hors ligne) : vue jury, toutes les rubriques et toutes les fiches ouvertes.
+let avant = null;
+window.addEventListener("beforeprint", () => {
+  avant = { brouillon, filtre };
+  brouillon = false; filtre = null;
+  toutRendre();
+  document.querySelectorAll("main > section").forEach((s) => s.classList.remove("cachee"));
+  document.querySelectorAll("details").forEach((d) => { d.open = true; });
+});
+window.addEventListener("afterprint", () => {
+  if (!avant) return;
+  brouillon = avant.brouillon; filtre = avant.filtre; avant = null;
+  toutRendre(); afficherPage();
+});
+
+toutRendre();
+afficherPage();
+}
+</script>
+</body>
+</html>
